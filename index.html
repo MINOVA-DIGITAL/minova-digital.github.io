@@ -303,6 +303,74 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
   .card{background:linear-gradient(160deg,#111d4c,#080e2a)}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== business-partner sections ===== */
+.cmp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;margin-top:clamp(40px,6vh,64px)}
+.cmp>div{border-radius:28px;padding:clamp(26px,3vw,40px);border:1px solid var(--line)}
+.cmp .sp{background:rgba(255,255,255,.02)}
+.cmp .bp{background:linear-gradient(160deg,rgba(47,123,255,.2),rgba(139,92,246,.2));border-color:rgba(150,160,255,.5);box-shadow:0 30px 90px -40px rgba(90,100,255,.9)}
+.cmp h3{margin:0 0 22px;font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.02em}
+.cmp .sp h3{color:var(--dim)}
+.cmp ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.cmp li{display:flex;gap:14px;align-items:flex-start;font-size:17px;line-height:1.45}
+.cmp li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%}
+.cmp .sp li{color:var(--dim)}.cmp .sp li::before{border:1.5px solid rgba(140,150,190,.45);background:linear-gradient(var(--dim),var(--dim)) center/10px 1.5px no-repeat}
+.cmp .bp li::before{background:linear-gradient(135deg,var(--blue),var(--violet)) ;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1a11 11 0 100 22 11 11 0 000-22zm-1.4 15.6L6.1 12.1l1.5-1.5 3 3 6-6 1.5 1.5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1a11 11 0 100 22 11 11 0 000-22zm-1.4 15.6L6.1 12.1l1.5-1.5 3 3 6-6 1.5 1.5z'/%3E%3C/svg%3E") center/contain no-repeat}
+.xp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:18px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--line)}
+.xp div{background:rgba(6,13,40,.85);padding:26px 24px}
+.xp b{display:block;font-size:17px;margin-bottom:6px;color:var(--sky)}
+.xp span{color:var(--mute);font-size:15px}
+.ops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(40px,6vh,64px)}
+.op{border:1px solid var(--line);border-radius:22px;padding:26px 24px;background:linear-gradient(160deg,rgba(20,34,88,.55),rgba(8,14,40,.6));transition:border-color .4s}
+.op:hover{border-color:rgba(160,170,255,.4)}
+.op .oi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(47,123,255,.25),rgba(139,92,246,.25));border:1px solid rgba(140,160,255,.3);margin-bottom:20px}
+.op .oi svg{width:22px;height:22px;stroke:#cfd8ff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.op h3{margin:0 0 8px;font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.op p{margin:0;color:var(--mute);font-size:15px;line-height:1.55}
+.inds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,6vh,64px)}
+.ind{border:1px solid var(--line);border-radius:26px;padding:30px 28px;background:rgba(255,255,255,.02);display:flex;flex-direction:column;gap:14px;transition:border-color .4s,background .4s}
+.ind:hover{border-color:rgba(160,170,255,.4);background:rgba(120,140,255,.05)}
+.ind h3{margin:0;font-size:21px;font-weight:700;letter-spacing:-.015em}
+.ind p{margin:0;color:var(--mute);font-size:15.5px}
+.ind ul{list-style:none;margin:auto 0 0;padding:6px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.ind li{font-size:13px;padding:6px 11px;border-radius:10px;background:rgba(150,170,255,.08);border:1px solid var(--line);color:#d4dcff}
+.found{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,6vw,90px);align-items:start}
+.found-l{position:sticky;top:18vh}
+.fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:var(--line)}
+.fl div{background:rgba(6,13,40,.88);padding:30px 28px}
+.fl b{display:flex;align-items:center;gap:12px;font-size:18px;margin-bottom:10px}
+.fl b i{flex:none;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--violet));box-shadow:0 0 12px rgba(120,130,255,.8)}
+.fl span{color:var(--mute);font-size:15px}
+.step .dl{display:inline-flex;margin-top:14px;font-size:14px;color:#d4dcff;padding:7px 13px;border-radius:10px;background:rgba(150,170,255,.08);border:1px solid var(--line)}
+.eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,6vh,64px)}
+.em{border:1px solid var(--line);border-radius:28px;padding:34px 30px;background:linear-gradient(160deg,rgba(20,34,88,.55),rgba(8,14,40,.6));display:flex;flex-direction:column}
+.em.hl{border-color:rgba(150,160,255,.5);background:linear-gradient(160deg,rgba(47,123,255,.2),rgba(139,92,246,.2))}
+.em small{font-size:13px;font-weight:600;color:var(--sky);margin-bottom:14px}
+.em h3{margin:0 0 10px;font-size:24px;font-weight:700;letter-spacing:-.02em}
+.em p{margin:0 0 22px;color:var(--mute);font-size:15.5px}
+.em ul{list-style:none;margin:auto 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
+.em li{display:flex;gap:10px;font-size:15px;color:#dfe5ff}
+.em li::before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:50%;background:var(--sky)}
+.inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:18px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--line)}
+.inc div{background:rgba(6,13,40,.88);padding:24px 22px}
+.inc b{display:block;font-size:16px;margin-bottom:6px}
+.inc span{color:var(--mute);font-size:14.5px}
+.inc-t{margin:clamp(48px,7vh,72px) 0 0;font-size:15px;font-weight:600;color:var(--sky)}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px);align-items:start}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-size:clamp(17px,1.5vw,20px);font-weight:600;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:focus-visible{outline:2px solid var(--sky);outline-offset:4px;border-radius:6px}
+.qa summary i{flex:none;position:relative;width:30px;height:30px;border-radius:50%;border:1px solid var(--line)}
+.qa summary i::before,.qa summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--ink);translate:-50% -50%;transition:transform .35s var(--ease)}
+.qa summary i::after{transform:rotate(90deg)}
+.qa details[open] summary i::after{transform:rotate(0)}
+.qa .ans{color:var(--mute);padding:0 0 24px;max-width:62ch;font-size:16px}
+@media(max-width:1000px){.ops{grid-template-columns:repeat(2,minmax(0,1fr))}.inds,.eng{grid-template-columns:repeat(2,minmax(0,1fr))}.xp,.inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.cmp,.found,.faq{grid-template-columns:minmax(0,1fr)}.found-l{position:static}}
+@media(max-width:640px){.ops,.inds,.eng,.fl{grid-template-columns:minmax(0,1fr)}.xp,.inc{grid-template-columns:minmax(0,1fr)}.cmp li{font-size:16px}}
+@media (max-width:860px),(pointer:coarse){.xp div,.fl div,.inc div{backdrop-filter:none}}
 </style>
 </head>
 <body>
@@ -326,7 +394,7 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
     <span>MINOVA<small>DIGITAL TECHNOLOGIES</small></span>
   </a>
   <nav class="nav" aria-label="Sections">
-    <a href="#services" data-k="n1">Services</a><a href="#work" data-k="n2">Work</a><a href="#process" data-k="n3">Process</a><a href="#contact" data-k="n4">Contact</a>
+    <a href="#approach" data-k="n0">Approach</a><a href="#services" data-k="n1">Services</a><a href="#work" data-k="n2">Work</a><a href="#process" data-k="n3">Process</a><a href="#contact" data-k="n4">Contact</a>
   </nav>
   <button class="lang lang-b" id="lang" type="button" aria-label="اللغة العربية / English">عربي</button>
   <a class="btn btn-p mag" href="https://wa.me/201021742187?text=Hello%20MINOVA" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg><b class="wa-t" data-k="wa" style="font-weight:600">WhatsApp</b></span></a>
@@ -334,7 +402,7 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 </header>
 <div id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
   <button class="mclose" id="menuX" type="button" aria-label="Close menu">×</button>
-  <a class="big" href="#services" data-k="n1">Services</a><a class="big" href="#work" data-k="n2">Work</a><a class="big" href="#process" data-k="n3">Process</a><a class="big" href="#contact" data-k="n4">Contact</a>
+  <a class="big" href="#approach" data-k="n0">Approach</a><a class="big" href="#services" data-k="n1">Services</a><a class="big" href="#work" data-k="n2">Work</a><a class="big" href="#process" data-k="n3">Process</a><a class="big" href="#contact" data-k="n4">Contact</a>
   <div class="row"><a class="btn btn-p" href="https://wa.me/201021742187?text=Hello%20MINOVA" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg><b data-k="wa" style="font-weight:600">WhatsApp</b></span></a><button class="lang lang-b" type="button">عربي</button></div>
 </div>
 <a id="fab" href="https://wa.me/201021742187?text=Hello%20MINOVA" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg></a>
@@ -342,7 +410,7 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 <main id="home"><span id="main" tabindex="-1"></span>
   <section class="hero" data-s="hero">
     <div class="hero-in">
-      <p class="kick" data-r0><i></i><span data-k="kick">Digital studio for shops and small factories in Egypt</span></p>
+      <p class="kick" data-r0><i></i><span data-k="kick">Business systems partner for retailers and manufacturers in Egypt</span></p>
       <h1 id="h1" data-k="h1" data-split>Software shaped around the way you work.</h1>
       <p class="lead" data-k="lead" data-r0>MINOVA designs and builds websites, mobile apps and management systems for retailers and manufacturers: clear, dependable and easy for everyone on your team, in Arabic and English.</p>
       <div class="ctas" data-r0>
@@ -364,12 +432,42 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
     </div>
   </section>
 
+
+  <section class="band" id="approach" data-s="approach">
+    <div class="wrap">
+      <p class="lbl" data-k="al0">Our approach</p>
+      <h2 data-k="ah">Not an IT supplier. A business partner.</h2>
+      <p class="sub" data-k="al">Many companies can build software. We start by understanding how your business runs, then design systems that fix the problems behind the numbers.</p>
+      <div class="cmp" id="cmp" data-r></div>
+      <div class="xp" id="xp" data-r></div>
+    </div>
+  </section>
+
   <section class="svc band" id="services" data-s="services" style="padding-inline:0">
     <div class="svc-head">
       <div><p class="lbl" data-k="sl0">What we build</p><h2 data-k="sh">Everything your business runs on, built as one.</h2></div>
       <p class="sub" data-k="sl">From the storefront your customers see to the systems your team relies on every day, designed together so everything works as one.</p>
     </div>
     <div class="svc-track" id="track"></div>
+  </section>
+
+
+  <section class="band" id="operations" data-s="operations">
+    <div class="wrap">
+      <p class="lbl" data-k="ol0">Operations and manufacturing</p>
+      <h2 data-k="oh">Built for the factory floor, not only the front office.</h2>
+      <p class="sub" data-k="ol">Our strongest ground. We bring the discipline of large industrial operations to plants and workshops of every size.</p>
+      <div class="ops" id="ops"></div>
+    </div>
+  </section>
+
+  <section class="band" id="industries" data-s="industries" style="padding-top:0">
+    <div class="wrap">
+      <p class="lbl" data-k="il0">Industries</p>
+      <h2 data-k="ih">Where we make the biggest difference.</h2>
+      <p class="sub" data-k="il">Every sector loses time in its own way. These are the businesses we know best, and the problems we solve most often.</p>
+      <div class="inds" id="inds"></div>
+    </div>
   </section>
 
   <section class="band" id="work" data-s="work">
@@ -382,13 +480,39 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
     </div>
   </section>
 
+
+  <section class="band" id="foundation" data-s="foundation">
+    <div class="wrap found">
+      <div class="found-l"><p class="lbl" data-k="fl0">Our foundation</p><h2 data-k="fh">Operational excellence, applied to software.</h2><p class="sub" data-k="flx">The same methods used to run large industrial operations guide every system we design.</p></div>
+      <div class="fl" id="fl" data-r></div>
+    </div>
+  </section>
+
   <section class="band" id="process" data-s="process">
     <div class="wrap">
       <div class="proc">
         <div class="proc-l"><p class="lbl" data-k="pl0">How we work</p><h2 data-k="ph">From the first conversation to long-term support.</h2><p class="sub" data-k="pl">One partner from start to finish. You see and approve every screen before we build it.</p></div>
         <div class="steps" id="steps"><div class="rail"><i id="rail"></i></div></div>
       </div>
-      <div class="prom" id="prom" data-r></div>
+    </div>
+  </section>
+
+
+  <section class="band" id="engage" data-s="engage">
+    <div class="wrap">
+      <p class="lbl" data-k="el0">Working together</p>
+      <h2 data-k="eh">Clear engagements, built to last.</h2>
+      <p class="sub" data-k="el">Scope, timeline and support are agreed in writing before work begins, so you always know what you are getting.</p>
+      <div class="eng" id="eng"></div>
+      <p class="inc-t" data-k="it">Included in every system</p>
+      <div class="inc" id="inc" data-r></div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" data-s="faq" style="padding-top:0">
+    <div class="wrap faq">
+      <div><p class="lbl" data-k="ql0">Questions</p><h2 data-k="qh">Before we start.</h2><p class="sub" data-k="ql">Straight answers to what business owners ask us most.</p></div>
+      <div class="qa" id="qa"></div>
     </div>
   </section>
 
@@ -403,7 +527,7 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
   </section>
 </main>
 
-<footer><div><span>© 2026 MINOVA Digital Technologies</span><br><span data-k="ft">Websites, apps and management systems for businesses in Egypt</span></div><nav class="fnav" aria-label="Footer"><a href="#services" data-k="n1">Services</a><a href="#work" data-k="n2">Work</a><a href="#process" data-k="n3">Process</a><a href="https://wa.me/201021742187?text=Hello%20MINOVA" target="_blank" rel="noopener">WhatsApp</a><a href="#home" data-k="top">Back to top ↑</a></nav></footer>
+<footer><div><span>© 2026 MINOVA Digital Technologies</span><br><span data-k="ft">Websites, apps and management systems for businesses in Egypt</span></div><nav class="fnav" aria-label="Footer"><a href="#approach" data-k="n0">Approach</a><a href="#services" data-k="n1">Services</a><a href="#industries" data-k="n5">Industries</a><a href="#work" data-k="n2">Work</a><a href="#process" data-k="n3">Process</a><a href="#faq" data-k="n6">FAQ</a><a href="https://wa.me/201021742187?text=Hello%20MINOVA" target="_blank" rel="noopener">WhatsApp</a><a href="#home" data-k="top">Back to top ↑</a></nav></footer>
 
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 
@@ -416,8 +540,15 @@ const G=window.gsap,ST=window.ScrollTrigger;
 const anim=!!(G&&ST)&&!still;
 if(anim){H.classList.add('anim');G.registerPlugin(ST)}
 
-const AR={skp:"تخطَّ ↓",skip:"انتقل إلى المحتوى",top:"العودة للأعلى ↑",n1:"خدماتنا",n2:"أعمالنا",n3:"منهجيتنا",n4:"تواصل معنا",wa:"واتساب",
-kick:"استوديو رقمي للمتاجر والمصانع الصغيرة في مصر",
+const AR={n0:"منهجنا",n5:"القطاعات",n6:"الأسئلة الشائعة",
+al0:"منهجنا",ah:"لسنا مورّد تقنية، بل شريك أعمال.",al:"تستطيع شركات كثيرة بناء البرمجيات. نحن نبدأ بفهم طريقة إدارة عملك، ثم نصمم أنظمة تعالج المشكلات الكامنة وراء الأرقام.",
+ol0:"التشغيل والتصنيع",oh:"مصممة لأرض المصنع، لا للمكاتب فقط.",ol:"هذا مجال قوتنا الأول. ننقل انضباط العمليات الصناعية الكبرى إلى المصانع والورش بمختلف أحجامها.",
+il0:"القطاعات",ih:"حيث نصنع الفارق الأكبر.",il:"لكل قطاع طريقته الخاصة في إهدار الوقت. هذه هي الأعمال التي نعرفها أكثر، والمشكلات التي نحلها أكثر من غيرها.",
+fl0:"أساسنا",fh:"التميز التشغيلي، مطبّقًا على البرمجيات.",flx:"الأساليب نفسها التي تُدار بها العمليات الصناعية الكبرى توجّه كل نظام نصممه.",
+el0:"العمل معًا",eh:"تعاقدات واضحة، مصممة لتدوم.",el:"نتفق كتابيًا على نطاق العمل والجدول الزمني والدعم قبل البدء، لتعرف دائمًا ما الذي ستحصل عليه.",it:"مشمول في كل نظام",
+ql0:"أسئلة",qh:"قبل أن نبدأ.",ql:"إجابات واضحة عن أكثر ما يسألنا عنه أصحاب الأعمال.",
+skp:"تخطَّ ↓",skip:"انتقل إلى المحتوى",top:"العودة للأعلى ↑",n1:"خدماتنا",n2:"أعمالنا",n3:"منهجيتنا",n4:"تواصل معنا",wa:"واتساب",
+kick:"شريك أنظمة الأعمال لمتاجر التجزئة والمصانع في مصر",
 h1:"برمجيات مصممة حول طريقة عملك.",
 lead:"تصمم MINOVA وتطوّر المواقع الإلكترونية وتطبيقات الهاتف وأنظمة الإدارة لمتاجر التجزئة والمصانع، بوضوح واعتمادية وسهولة استخدام لكل فرد في فريقك، باللغتين العربية والإنجليزية.",
 c1:"ابدأ مشروعك",c2:"شاهد أعمالنا",scroll:"مرّر",ml:"لماذا MINOVA",
@@ -440,7 +571,7 @@ cases:[
 {dev:"lu",glow:"rgba(243,150,190,.25)",name:["LUMIA Care","LUMIA Care"],
 prob:["An importer of European beauty and personal-care products was running sales, stock and marketing across chat threads and notebooks. We gave the business one place to run everything.","مستورد لمنتجات التجميل والعناية الشخصية الأوروبية كان يدير المبيعات والمخزون والتسويق عبر المحادثات والدفاتر. وفرنا له مكانًا واحدًا يدير منه كل شيء."],
 f:[["Bilingual online store","متجر إلكتروني بلغتين"],["Order management app","تطبيق إدارة الطلبات"],["Live stock and pricing","مخزون وأسعار لحظية"],["Automatic social posts","نشر تلقائي على السوشيال"]],
-tags:[["Web","الويب"],["Android","أندرويد"],["AI","الذكاء الاصطناعي"]],link:["https://lumia-store.github.io","Visit the store","زيارة المتجر"]},
+tags:[["Web","الويب"],["Android","أندرويد"],["Windows","ويندوز"]],link:["https://lumia-store.github.io","Visit the store","زيارة المتجر"]},
 {dev:"pos",glow:"rgba(47,123,255,.3)",name:["Beverage retail store","متجر مشروبات"],
 prob:["A busy store needed faster checkout, complete stock control and full visibility of home deliveries, with a day-end that always balances.","متجر يشهد إقبالًا كبيرًا احتاج إلى بيع أسرع، وتحكم كامل في المخزون، ومتابعة دقيقة لطلبات التوصيل، وإغلاق يومي متوازن دائمًا."],
 f:[["Fast checkout","بيع سريع"],["Store and warehouse stock","مخزون المتجر والمستودع"],["Delivery tracking","متابعة التوصيل"],["Works offline","يعمل دون إنترنت"]],
@@ -455,6 +586,53 @@ steps:[
 ["M16 18l6-6-6-6M8 6l-6 6 6 6","Build","نطوّر","We deliver working versions early and test them on your own devices and hardware.","نسلّم نسخًا عاملة مبكرًا ونختبرها على أجهزتك ومعداتك الفعلية."],
 ["M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z","Support","ندعم","We train your team, then support and evolve the system as your business grows.","ندرّب فريقك، ثم نواصل الدعم والتطوير مع نمو أعمالك."]],
 prom:[["Truly bilingual","ثنائي اللغة فعليًا","Arabic and English, with proper right-to-left design.","العربية والإنجليزية بتصميم صحيح من اليمين إلى اليسار."],["Mobile-first","الهاتف أولًا","Designed for the phones your customers and team use.","مصمم للهواتف التي يستخدمها عملاؤك وفريقك."],["Built to keep working","مصمم ليستمر","Critical systems keep running even when the internet does not.","الأنظمة الحيوية تواصل العمل حتى عند انقطاع الإنترنت."],["Transparent pricing","تسعير شفاف","Scope, revisions and support agreed in writing.","نطاق العمل والتعديلات والدعم متفق عليها كتابيًا."]]};
+
+const T2={
+cmp:[["IT supplier","مورّد تقنية",[["Takes the order as it is","ينفّذ الطلب كما هو"],["Delivers screens and features","يسلّم شاشات وخصائص"],["Measures success at launch","يقيس النجاح عند التسليم"],["Moves on to the next project","ينتقل إلى المشروع التالي"]]],
+ ["Business partner","شريك أعمال",[["Maps how your work really flows","يرسم مسار عملك الفعلي"],["Turns problems into documented requirements","يحوّل المشكلات إلى متطلبات موثقة"],["Measures success in time saved and errors removed","يقيس النجاح بالوقت الموفَّر والأخطاء التي اختفت"],["Stays to support, improve and extend","يبقى للدعم والتحسين والتوسع"]]]],
+xp:[["Manufacturing","التصنيع","Hands-on experience inside multi-plant industrial operations.","خبرة عملية داخل عمليات صناعية متعددة المصانع."],
+ ["Automation","الأتمتة","Shop-floor systems, traceability and hardware integration.","أنظمة أرض المصنع والتتبع وربط الأجهزة."],
+ ["Operational excellence","التميز التشغيلي","Process improvement, quality systems and KPIs.","تحسين العمليات وأنظمة الجودة ومؤشرات الأداء."],
+ ["Engineering","الهندسة","A mechatronics foundation, shaped in European industry.","أساس في هندسة الميكاترونكس، صقلته الصناعة الأوروبية."]],
+ops:[["M3 3v18h18M7 15l4-4 3 3 5-6","Production tracking","متابعة الإنتاج","Orders, stages and output followed live, from planning to delivery.","أوامر التشغيل والمراحل والإنتاج لحظيًا، من التخطيط حتى التسليم."],
+ ["M9 11l3 3 8-8M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9","Quality inspection","الفحص والجودة","Digital checklists, defect recording and quality gates with photo evidence.","قوائم فحص رقمية وتسجيل العيوب وبوابات جودة موثقة بالصور."],
+ ["M4 5v14M8 5v14M11 5v14M15 5v14M18 5v14M21 5v14","Traceability and labels","التتبع والملصقات","Serial numbers and barcodes that trace every part and product.","أرقام تسلسلية وباركود لتتبع كل جزء ومنتج."],
+ ["M3 5h18v16H3zM3 10h18M8 3v4M16 3v4","Planning and capacity","التخطيط والطاقة","Workload, targets and capacity visible before the week begins.","حجم العمل والمستهدفات والطاقة الإنتاجية واضحة قبل بداية الأسبوع."],
+ ["M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8","Materials and inventory","الخامات والمخزون","Raw materials, work in progress and finished goods at true cost.","الخامات والإنتاج تحت التشغيل والمنتج التام بتكلفته الحقيقية."],
+ ["M16 20v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2M9 10a4 4 0 100-8 4 4 0 000 8zM22 20v-2a4 4 0 00-3-3.9M16 2.1a4 4 0 010 7.8","Workforce and shifts","العمالة والورديات","Attendance, output-based pay and shift performance.","الحضور والأجر حسب الإنتاج وأداء الورديات."],
+ ["M4 20V10M10 20V4M16 20v-7M22 20H2","Management dashboards","لوحات الإدارة","The KPIs that matter, on screen and on the owner's phone.","المؤشرات المهمة على الشاشة وعلى هاتف صاحب العمل."],
+ ["M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3M7 12h10","Shop-floor devices","أجهزة أرض المصنع","Tablets, handheld scanners and label printers, selected and integrated.","اختيار وربط الأجهزة اللوحية وقارئات الباركود وطابعات الملصقات."]],
+inds:[["Manufacturing and workshops","المصانع والورش","Paper job cards, unknown yield and costs discovered too late.","كروت تشغيل ورقية، ونسب تصافٍ غير معروفة، وتكاليف تُكتشف بعد فوات الأوان.",[["Production","الإنتاج"],["Quality","الجودة"],["Costing","التكاليف"]]],
+ ["Retail and supermarkets","متاجر التجزئة والسوبرماركت","Slow checkout, stock gaps and cash that does not match.","بيع بطيء، ونقص في المخزون، ونقدية لا تطابق الحسابات.",[["Point of sale","نقاط البيع"],["Inventory","المخزون"],["Reports","التقارير"]]],
+ ["Wholesale, import and distribution","الجملة والاستيراد والتوزيع","Orders spread across chats, landed costs guessed and balances unclear.","طلبات متفرقة بين المحادثات، وتكاليف استيراد تقديرية، وأرصدة غير واضحة.",[["Orders","الطلبات"],["Pricing","التسعير"],["Receivables","المستحقات"]]],
+ ["Food and beverage","الأغذية والمشروبات","Menus, delivery orders and drivers managed by phone calls.","قوائم وطلبات توصيل ومندوبون يُدارون بالمكالمات.",[["Digital menu","قائمة رقمية"],["Delivery","التوصيل"],["Online ordering","الطلب أونلاين"]]],
+ ["Clinics, salons and academies","العيادات والصالونات والأكاديميات","Bookings, memberships and renewals tracked by hand.","حجوزات واشتراكات وتجديدات تُتابع يدويًا.",[["Booking","الحجز"],["Memberships","الاشتراكات"],["Reminders","التذكيرات"]]],
+ ["Real estate and dealerships","العقارات ومعارض السيارات","Listings scattered across groups and leads lost in replies.","عروض متفرقة بين المجموعات، وعملاء محتملون يضيعون بين الردود.",[["Listings","العروض"],["Leads","العملاء المحتملون"],["Catalogue","الكتالوج"]]]],
+fl:[["Process mapping","رسم العمليات","We document how work flows today before deciding what should change.","نوثّق كيف يسير العمل اليوم قبل أن نقرر ما يجب تغييره."],
+ ["Waste elimination","إزالة الهدر","Lean thinking removes double entry, waiting and rework.","التفكير الرشيق يزيل الإدخال المكرر والانتظار وإعادة العمل."],
+ ["Root-cause analysis","تحليل الأسباب الجذرية","We fix why problems happen, not only where they appear.","نعالج سبب حدوث المشكلة، لا مكان ظهورها فقط."],
+ ["Standard work","العمل القياسي","Clear procedures built into the system, so quality never depends on memory.","إجراءات واضحة مدمجة في النظام، فلا تعتمد الجودة على الذاكرة."],
+ ["Measurable KPIs","مؤشرات قابلة للقياس","Every system reports the few numbers that run the business.","كل نظام يعرض الأرقام القليلة التي تُدار بها الأعمال."],
+ ["User adoption","تبنّي المستخدمين","Simple design and hands-on training, so the whole team actually uses it.","تصميم بسيط وتدريب عملي، ليستخدمه الفريق كله فعلًا."]],
+eng:[["Start","البداية","Project delivery","تنفيذ المشروع","A defined scope, timeline and price, from discovery to go-live.","نطاق وجدول زمني وسعر محدد، من مرحلة الفهم حتى التشغيل.",[["Scope agreed in writing","نطاق عمل متفق عليه كتابيًا"],["Designs approved before development","تصميمات معتمدة قبل التطوير"],["Go-live and team training","التشغيل وتدريب الفريق"]]],
+ ["Every system","كل نظام","Yearly care plan","خطة رعاية سنوية","Your system stays secure, up to date and supported, year after year.","يبقى نظامك آمنًا ومحدّثًا ومدعومًا عامًا بعد عام.",[["Updates and fixes","التحديثات والإصلاحات"],["Backups and monitoring","النسخ الاحتياطي والمتابعة"],["Priority support","دعم بأولوية"]],1],
+ ["Grow","النمو","Long-term partnership","شراكة طويلة المدى","A technology partner that grows with your business.","شريك تقني ينمو مع أعمالك.",[["Continuous improvement","تحسين مستمر"],["New modules as you expand","وحدات جديدة مع توسعك"],["Regular performance reviews","مراجعات دورية للأداء"]]]],
+inc:[["Your own admin panel","لوحة إدارة خاصة بك","Manage products, content and orders without waiting for us.","أدِر المنتجات والمحتوى والطلبات دون انتظارنا."],
+ ["Roles and permissions","الصلاحيات","Each person sees and does only what their role allows.","كل شخص يرى وينفّذ ما تسمح به صلاحياته فقط."],
+ ["Backups","النسخ الاحتياطي","Your data is backed up automatically.","بياناتك محفوظة تلقائيًا."],
+ ["Truly bilingual","ثنائي اللغة فعليًا","Arabic and English, with proper right-to-left design.","العربية والإنجليزية بتصميم صحيح من اليمين إلى اليسار."],
+ ["Mobile-first","الهاتف أولًا","Designed for the phones your customers and team use.","مصمم للهواتف التي يستخدمها عملاؤك وفريقك."],
+ ["Built to keep working","مصمم ليستمر","Critical systems keep running even when the internet does not.","الأنظمة الحيوية تواصل العمل حتى عند انقطاع الإنترنت."],
+ ["Documentation","التوثيق","A clear user guide for your team.","دليل استخدام واضح لفريقك."],
+ ["Transparent pricing","تسعير شفاف","Scope, revisions and support agreed in writing.","نطاق العمل والتعديلات والدعم متفق عليها كتابيًا."]],
+qa:[["How long does a project take?","كم يستغرق المشروع؟","A website usually takes a few weeks. Operational systems are delivered in phases, with a first working version early. The exact timeline is agreed after the discovery stage.","يستغرق الموقع الإلكتروني عادة بضعة أسابيع. أما أنظمة التشغيل فتُسلَّم على مراحل، مع نسخة عاملة أولى في وقت مبكر. ويُتفق على الجدول الزمني الدقيق بعد مرحلة الفهم."],
+ ["Can you work with our existing spreadsheets and tools?","هل يمكنكم العمل مع ملفاتنا وأدواتنا الحالية؟","Yes. We start from what you already use, bring your existing data into the new system and connect to the tools you rely on wherever possible.","نعم. نبدأ مما تستخدمه حاليًا، وننقل بياناتك الموجودة إلى النظام الجديد، ونربطه بالأدوات التي تعتمد عليها كلما أمكن."],
+ ["Who owns the system and the data?","لمن تعود ملكية النظام والبيانات؟","Your business data belongs to you. Every system includes an admin panel, so your team can manage content, products and orders without depending on us.","بيانات عملك ملك لك. ويتضمن كل نظام لوحة إدارة، ليتمكن فريقك من إدارة المحتوى والمنتجات والطلبات دون الاعتماد علينا."],
+ ["What happens after launch?","ماذا يحدث بعد التشغيل؟","Every system comes with a yearly care plan covering updates, fixes, backups and support. We stay available to extend it as your business grows.","يأتي كل نظام مع خطة رعاية سنوية تشمل التحديثات والإصلاحات والنسخ الاحتياطي والدعم، ونبقى متاحين لتطويره مع نمو أعمالك."],
+ ["Do you only work with large companies?","هل تعملون مع الشركات الكبرى فقط؟","No. We work with shops, workshops and factories of every size. The approach is the same; the solution is sized to the business.","لا. نعمل مع المتاجر والورش والمصانع بمختلف أحجامها. المنهجية واحدة، والحل يُصمَّم على قدر العمل."],
+ ["Are your systems available in Arabic?","هل أنظمتكم متاحة بالعربية؟","Yes. Every system is fully bilingual, with proper right-to-left design and Arabic that reads naturally.","نعم. كل نظام ثنائي اللغة بالكامل، بتصميم صحيح من اليمين إلى اليسار ولغة عربية سليمة."],
+ ["How do we start?","كيف نبدأ؟","Send us a message describing what you sell or make and where time is being lost. We arrange a short discovery conversation, then reply with recommendations, a plan and a transparent quote.","أرسل لنا رسالة تصف ما تبيعه أو تصنّعه وأين يضيع الوقت. نرتب حوارًا قصيرًا للتعرف على عملك، ثم نرد بتوصيات وخطة وعرض سعر شفاف."]]};
+const DL=[["You receive: a process map and findings","تستلم: خريطة العمليات والملاحظات"],["You receive: documented requirements and screen designs","تستلم: متطلبات موثقة وتصميمات الشاشات"],["You receive: working releases, tested on your hardware","تستلم: إصدارات عاملة مختبرة على أجهزتك"],["You receive: training, a user guide and a yearly care plan","تستلم: تدريبًا ودليل استخدام وخطة رعاية سنوية"]];
 
 const STORY=[
  ["The problem","المشكلة","Most businesses still run on paper.","معظم الأعمال ما زالت تُدار على الورق.","Notebooks, receipts and chat threads hold the numbers that decide your day.","دفاتر وإيصالات ومحادثات تحمل الأرقام التي تحدد يومك بالكامل."],
@@ -480,9 +658,20 @@ function render(){
   $('#track').innerHTML=T.svc.map((s,i)=>`<article class="card tilt"><span class="k">${String(i+1).padStart(2,'0')} / 06</span><div class="ic">${ic(s[0])}</div><h3>${lang==='en'?s[1]:s[2]}</h3><p>${lang==='en'?s[3]:s[4]}</p></article>`).join('');
   $('#cases').innerHTML=T.cases.map(c=>`<article class="case" style="--glow:${c.glow}"><div>${c.badge?`<span class="badge">${L(c.badge)}</span>`:''}<h3>${L(c.name)}</h3><p>${L(c.prob)}</p><ul class="chips">${c.f.map(f=>`<li>${L(f)}</li>`).join('')}</ul><div class="tags">${c.tags.map(t=>`<span>${L(t)}</span>`).join('')}</div>${c.link?`<a class="btn btn-g go mag" href="${c.link[0]}" target="_blank" rel="noopener"><span>${lang==='en'?c.link[1]:c.link[2]} ↗</span></a>`:''}</div><div class="stage"><div class="float">${screens[c.dev]()}</div></div></article>`).join('');
   $('#steps').innerHTML=`<div class="rail"><i id="rail"></i></div>`+T.steps.map(s=>`<div class="step"><span class="dot">${ic(s[0])}</span><h3>${lang==='en'?s[1]:s[2]}</h3><p>${lang==='en'?s[3]:s[4]}</p></div>`).join('');
-  $('#prom').innerHTML=T.prom.map(p=>`<div><b>${lang==='en'?p[0]:p[1]}</b><span>${lang==='en'?p[2]:p[3]}</span></div>`).join('');
+  if($('#prom'))$('#prom').innerHTML=T.prom.map(p=>`<div><b>${lang==='en'?p[0]:p[1]}</b><span>${lang==='en'?p[2]:p[3]}</span></div>`).join('');
   $('#chs').innerHTML=STORY.map((c,i)=>`<div class="ch" data-i="${i}"><small>${lang==='en'?c[0]:c[1]}</small><h2>${lang==='en'?c[2]:c[3]}</h2><p>${lang==='en'?c[4]:c[5]}</p></div>`).join('');
   $('#sdots').innerHTML=STORY.map((c,i)=>`<button type="button" data-c="${i}" aria-label="${lang==='en'?c[2]:c[3]}"></button>`).join('');
+
+  const E=lang==='en';
+  $('#cmp').innerHTML=T2.cmp.map((c,i)=>`<div class="${i?'bp':'sp'}"><h3>${E?c[0]:c[1]}</h3><ul>${c[2].map(x=>`<li>${L(x)}</li>`).join('')}</ul></div>`).join('');
+  $('#xp').innerHTML=T2.xp.map(x=>`<div><b>${E?x[0]:x[1]}</b><span>${E?x[2]:x[3]}</span></div>`).join('');
+  $('#ops').innerHTML=T2.ops.map(o=>`<article class="op rc"><div class="oi">${ic(o[0])}</div><h3>${E?o[1]:o[2]}</h3><p>${E?o[3]:o[4]}</p></article>`).join('');
+  $('#inds').innerHTML=T2.inds.map(o=>`<article class="ind rc"><h3>${E?o[0]:o[1]}</h3><p>${E?o[2]:o[3]}</p><ul>${o[4].map(t=>`<li>${L(t)}</li>`).join('')}</ul></article>`).join('');
+  $('#fl').innerHTML=T2.fl.map(o=>`<div><b><i></i>${E?o[0]:o[1]}</b><span>${E?o[2]:o[3]}</span></div>`).join('');
+  $('#eng').innerHTML=T2.eng.map(o=>`<article class="em rc${o[7]?' hl':''}"><small>${E?o[0]:o[1]}</small><h3>${E?o[2]:o[3]}</h3><p>${E?o[4]:o[5]}</p><ul>${o[6].map(t=>`<li>${L(t)}</li>`).join('')}</ul></article>`).join('');
+  $('#inc').innerHTML=T2.inc.map(x=>`<div><b>${E?x[0]:x[1]}</b><span>${E?x[2]:x[3]}</span></div>`).join('');
+  $('#qa').innerHTML=T2.qa.map(q=>`<details><summary>${E?q[0]:q[1]}<i aria-hidden="true"></i></summary><p class="ans">${E?q[2]:q[3]}</p></details>`).join('');
+  $$('#steps .step').forEach((st,i)=>{if(DL[i])st.insertAdjacentHTML('beforeend',`<span class="dl">${L(DL[i])}</span>`)});
   split($('#h1'),'w');storyUpd(true);
   window.MINOVA_RTL=lang==='ar';
   bindHover();
@@ -509,6 +698,7 @@ function build(){
   // manifesto: words light up as you read
   // services: pinned sideways scroll on wide screens
   // services: the six cards rise in, row by row
+  ST.batch('.rc',{start:'top 92%',once:true,onEnter:els=>G.from(els,{y:50,opacity:0,duration:1,ease:'expo.out',stagger:.07,clearProps:'transform,opacity'})});
   ST.batch('.card',{start:'top 90%',once:true,onEnter:els=>G.from(els,{y:70,opacity:0,duration:1.1,ease:'expo.out',stagger:.09,clearProps:'transform,opacity'})});
   // work: each card sinks back as the next one stacks on top
   const cs=G.utils.toArray('.case');
@@ -603,7 +793,7 @@ addEventListener('resize',()=>{if(innerWidth>860)menu(false)});
 
 /* which section you're in: underline it in the menu; show the WhatsApp button on phones between hero and contact */
 const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)$$('.nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
-['services','work','process','contact'].forEach(id=>spy.observe(D.getElementById(id)));
+['approach','services','work','process','contact'].forEach(id=>spy.observe(D.getElementById(id)));
 const fab=$('#fab');let inHero=true,inCta=false;
 const fabUp=()=>fab.classList.toggle('on',!inHero&&!inCta);
 new IntersectionObserver(es=>{inHero=es[0].isIntersecting;fabUp()},{threshold:.15}).observe($('.hero'));
