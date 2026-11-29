@@ -1013,6 +1013,12 @@ const S={
  services:()=>wide()?{x:2.9,y:1.2,z:-3,s:.7,ry:-.45,rx:-.2,o:.5}:{x:0,y:2.6,z:-4,s:.5,ry:-.4,rx:-.2,o:0},
  work:()=>wide()?{x:0,y:0,z:-6,s:1.1,ry:.25,rx:.1,o:.22}:{x:0,y:2.6,z:-4,s:.5,ry:.25,rx:.1,o:0},
  process:()=>wide()?{x:-.6,y:-.4,z:-6,s:1,ry:.45,rx:.15,o:.28}:{x:0,y:2.6,z:-3,s:.5,ry:.4,rx:.15,o:0},
+ approach:()=>wide()?{x:2.9,y:1.2,z:-3,s:.7,ry:-.45,rx:-.2,o:.45}:{x:0,y:2.6,z:-4,s:.5,ry:-.4,rx:-.2,o:0},
+ operations:()=>wide()?{x:-2.6,y:1,z:-5,s:.8,ry:.4,rx:-.1,o:.3}:{x:0,y:2.6,z:-4,s:.5,ry:.3,rx:-.1,o:0},
+ industries:()=>wide()?{x:2.6,y:-.6,z:-5,s:.8,ry:-.35,rx:.1,o:.28}:{x:0,y:2.6,z:-4,s:.5,ry:-.3,rx:.1,o:0},
+ foundation:()=>wide()?{x:-2.4,y:.3,z:-6,s:1,ry:.35,rx:.12,o:.25}:{x:0,y:2.6,z:-3,s:.5,ry:.35,rx:.12,o:0},
+ engage:()=>wide()?{x:2.4,y:.8,z:-5,s:.8,ry:-.4,rx:-.15,o:.3}:{x:0,y:2.6,z:-4,s:.5,ry:-.4,rx:-.15,o:0},
+ faq:()=>wide()?{x:-1.8,y:-.3,z:-6,s:.9,ry:.3,rx:.1,o:.22}:{x:0,y:2.6,z:-3,s:.5,ry:.3,rx:.1,o:0},
  cta:()=>{const r=document.getElementById('contact').getBoundingClientRect(),f=(r.top+innerHeight*(wide()?.2:.17))/innerHeight,y=(.5-f)*2*Math.tan(THREE.MathUtils.degToRad(17.5))*9;   // the logo rides with the contact section
    return wide()?{x:0,y,z:0,s:.46,ry:0,rx:.06,o:1}:{x:0,y,z:0,s:.48,ry:0,rx:.06,o:1}}
 };
@@ -1024,7 +1030,7 @@ function target(){
   for(let k=0;k<secs.length;k++){if(secs[k].getBoundingClientRect().top<=mid)i=k}
   const r=secs[i].getBoundingClientRect();
   let p=Math.min(1,Math.max(0,(mid-r.top)/Math.max(1,r.height)));
-  const a=S[secs[i].dataset.s](),b=secs[i+1]?S[secs[i+1].dataset.s]():a;
+  const pos=n=>(S[n]||S.services)();const a=pos(secs[i].dataset.s),b=secs[i+1]?pos(secs[i+1].dataset.s):a;
   const bl=+(secs[i].dataset.blend||.45),t=ss2(Math.min(1,Math.max(0,(p-bl)/(1-bl))));
   const o={};for(const k in a)o[k]=a[k]+(b[k]-a[k])*t;
   if(window.MINOVA_RTL){o.x=-o.x;o.ry=-o.ry}
